@@ -1,4 +1,4 @@
-启动 HSD 最简单的方法是使用默认控制面板 `HSDHttpServerControlPannelController`，你只要将控制面板视图显示出来便能控制 HSD 的行为（注意：控制面板视图控制器你自己负责它的生命周期管理，不要被释放）。
+启动 HSD 最简单的方法是使用默认控制面板 `HSDHttpServerControlPannelController`，你只要将控制面板视图显示出来便能控制 HSD 的行为（注意：控制面板视图控制器你自己负责它的生命周期管理，使用前不要被释放）。
 
 下面是几种将 HSD 集成到你自己项目中的方式。
 
