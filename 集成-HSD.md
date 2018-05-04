@@ -55,4 +55,4 @@ Build Phases -> Link Binary With Libraries 增加： libxml2.tbd
 
 ## 二、特定配置下集成
 
-你可能希望只在 Debug 配置下集成 HSD，下面已静态库集成方式为例。
+你可能希望只在 Debug 配置下集成 HSD，下面以静态库集成方式为例。
