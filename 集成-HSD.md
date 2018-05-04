@@ -35,6 +35,22 @@ ZipArchive_INCLUDE=1
 
 ### 2. 源代码方式
 
+可以将代码、资源文件和第三方代码拖入你自己的项目中，以源代码方式集成 HSD。
+
+项目根目录有3个文件夹：
+
+Classes/：HSD 核心代码（必需）；
+
+Resources/：资源文件（前端代码，必需）；
+
+ThirdParties/：第三方代码（视你项目实际情况添加）。
+
+当前，HSD 基于的 CocoaHTTPServer 对一些动态库有依赖，可能需要增加头文件搜索路径和链接选项。
+
+Build Settings -> Header Search Paths 增加：${SDK_DIR}/usr/include/libxml2
+
+Build Phases -> Link Binary With Libraries 增加： libxml2.tbd
+
 ### 3. CocoaPods方式（TODO）
 
 ## 二、特定配置下集成
