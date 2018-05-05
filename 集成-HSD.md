@@ -56,3 +56,25 @@ Build Phases -> Link Binary With Libraries 增加： libxml2.tbd
 ## 二、特定配置下集成
 
 你可能希望只在 Debug 配置下集成 HSD，下面以静态库集成方式为例。
+
+HSD 不要拖入 Xcode 工程中，先放在你项目磁盘目录的合适位置，通过设置编译参数实现 Debug 配置下的集成。需要处理的文件包括头文件、静态库、资源文件。
+
+#### 仅在 Debug 配置下查找 HSD 头文件
+
+Build Settings -> Header Search Paths，展开下拉箭头，在 Debug 配置中添加 HSD 头文件。（Xcode 支持拖拽设置，你只需要从 Finder 中将 HSD 头文件目录拖入搜索列表，Xcode 会自动完成输入。）
+
+#### 仅在 Debug 配置下查找和链接 HSD 静态库
+
+Build Settings -> Library Search Paths，展开下拉箭头，在 Debug 配置中添加 libHttpServerDebug.a。（同样的，你可以通过拖拽完成设置。）
+
+Build Settings -> Other Link Flags，展开下拉箭头，在 Debug 配置中添加语句 -lHttpServerDebug。（告诉编译器，需要链接 libHttpServerDebug.a 静态库。）
+
+#### 仅在 Debug 配置下拷贝 HSD 资源文件
+
+Build Phases -> Run Script（如果没有 Run Script，有加号按钮，点击选择 New Run Script Phase），在其中增加如下一段 shell 脚本。脚本的含义应该很容易理解，需要注意的是将要被拷贝的 HttpServerDebug.bundle 的路径，需要按实际情况填写。（如果实在不知道如何填写，可直接使用下面的原始脚本，文件找不到你的项目是跑不起来的，注意观察 Xcode 的报错日志，再相应修改。）
+
+```
+if [ "${CONFIGURATION}" == "Debug" ]; then
+    cp -r "${PROJECT_DIR}/HttpServerDebug.bundle" "${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app"
+fi
+```
