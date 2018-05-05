@@ -10,7 +10,7 @@
 
 项目根目录下有 `archive.sh` 脚本，在根目录下执行 `bash archive.sh` 便能打包。
 
-产出在根目录的 `output/` 目录下，包含4中类型的文件，将这些产出物拖入到你自己的项目中即可：
+产出在根目录的 `output/` 目录下，包含4中类型的文件，将这些产出物拖入到你自己的项目中即可。注意，HSD 中使用了 Category，在 Build Settings -> Other Link Flags 增加 -ObjC，以保证所有的 Category 都被加载。
 
 Documents/：接口文档（非必需）；
 
