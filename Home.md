@@ -4,5 +4,5 @@ iOS APP 在脱离Xcode后，难以进行现场调试。已有一些 Native 的�
 
 HSD 非常轻量级，响应快速，不需要安装额外的软件，对原本的 APP 运行几乎没有影响。利用 HSD 你可以打破 iOS APP 黑盒调试的困境，通过 PC 或其它终端远程调试 APP，提升开发效率。
 
-可参考 Wiki [集成方法](https://github.com/rob2468/HttpServerDebug/wiki/%E9%9B%86%E6%88%90-HSD)，了解集成方式。
+可参考 Wiki [集成方法](https://github.com/rob2468/HttpServerDebug/wiki/%E9%9B%86%E6%88%90%E6%96%B9%E6%B3%95)，了解集成方式。
 
