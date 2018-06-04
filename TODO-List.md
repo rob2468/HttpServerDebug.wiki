@@ -2,6 +2,15 @@
 
 可能的改善点：
 
-* 学习 Xcode "view hierarchy debug"，丰富视图调试能力
+* file explorer，支持右击打开、下载
+* 增加单元测试
+* view debug, show clipped content，两种显示方式切换
+* view debug 使用基类接口访问view的属性
+* view debug 选中视图后自动scroll navigation items
+* view debug 拖拽旋转支持吸附效果
 * 视图调试，选中视图时，显示其父视图链
-* HSD 核心代码与 HttpServer 解耦（目前使用是 CocoaHTTPServer）
+* 学习 Xcode "view hierarchy debug"，丰富视图调试能力
+* view debug, preventevent 控制台有warning
+* post请求支持多数据块(验证大的text/plain是否会切块)
+* Content-Type类型判断（根据文件后缀有缺陷）
+* 支持打印断点处的堆栈
