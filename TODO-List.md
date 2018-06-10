@@ -2,7 +2,6 @@
 
 可能的改善点：
 
-* file explorer，支持右击打开、下载
 * 增加单元测试
 * view debug, show clipped content，两种显示方式切换
 * view debug 使用基类接口访问view的属性
@@ -14,3 +13,7 @@
 * post请求支持多数据块(验证大的text/plain是否会切块)
 * Content-Type类型判断（根据文件后缀有缺陷）
 * 支持打印断点处的堆栈
+
+完成
+
+* file explorer，支持右击打开、下载
