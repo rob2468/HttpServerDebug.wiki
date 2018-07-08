@@ -13,6 +13,7 @@
 * post请求支持多数据块(验证大的text/plain是否会切块)
 * Content-Type类型判断（根据文件后缀有缺陷）
 * 支持打印断点处的堆栈
+* 减少对第三方库的依赖（如 SSZipArchive、FMDB）
 
 完成
 
