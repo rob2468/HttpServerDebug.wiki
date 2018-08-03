@@ -13,9 +13,10 @@
 * post请求支持多数据块(验证大的text/plain是否会切块)
 * Content-Type类型判断（根据文件后缀有缺陷）
 * 支持打印断点处的堆栈
-* 减少对第三方库的依赖（如 SSZipArchive、FMDB）
+* 减少对第三方库的依赖（如 FMDB）
 
 完成
 
-* file explorer，支持右击打开、下载
+* 废弃对 SSZipArchive 的依赖
 * view debug，支持导航侧边栏和属性侧边栏显示和隐藏
+* file explorer，支持右击打开、下载
