@@ -1,9 +1,8 @@
 欢迎大家提交 PR，改善 HSD。
 
 可能的改善点：
-
+* view debug, show clipped content，增量而不是全量更新视图
 * 增加单元测试
-* view debug, show clipped content，两种显示方式切换
 * view debug 使用基类接口访问 view 的属性
 * view debug 选中视图后自动 scroll navigation items
 * 视图调试，选中视图时，显示其父视图链
@@ -16,6 +15,7 @@
 
 完成
 
+* view debug, show clipped content，两种显示方式切换
 * 使用 localStorage 保存用户的使用习惯
 * Orient to 2D 和 Orient to 3D 工具栏按钮状态跟画布的旋转状态保持同步
 * view debug 拖拽旋转支持吸附效果
