@@ -15,6 +15,7 @@
 
 完成
 
+* file explorer，支持右击删除
 * view debug, show clipped content，两种显示方式切换
 * 使用 localStorage 保存用户的使用习惯
 * Orient to 2D 和 Orient to 3D 工具栏按钮状态跟画布的旋转状态保持同步
