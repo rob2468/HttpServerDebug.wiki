@@ -1,6 +1,7 @@
 欢迎大家提交 PR，改善 HSD。
 
 可能的改善点：
+* file explorer，支持上传文件
 * view debug, show clipped content，增量而不是全量更新视图
 * 增加单元测试
 * view debug 使用基类接口访问 view 的属性
@@ -9,7 +10,6 @@
 * 学习 Xcode "view hierarchy debug"，丰富视图调试能力
 * view debug, preventevent 控制台有warning
 * post请求支持多数据块(验证大的text/plain是否会切块)
-* Content-Type类型判断（根据文件后缀有缺陷）
 * 支持打印断点处的堆栈
 * 减少对第三方库的依赖（如 FMDB）
 
