@@ -15,6 +15,7 @@
 
 完成
 
+* file explorer，支持预览图片
 * file explorer，支持右击删除
 * view debug, show clipped content，两种显示方式切换
 * 使用 localStorage 保存用户的使用习惯
