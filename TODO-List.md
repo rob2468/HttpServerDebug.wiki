@@ -1,6 +1,7 @@
 欢迎大家提交 PR，改善 HSD。
 
 可能的改善点：
+* 本地化字符串
 * view debug, show clipped content，增量而不是全量更新视图
 * 增加单元测试
 * view debug 使用基类接口访问 view 的属性
