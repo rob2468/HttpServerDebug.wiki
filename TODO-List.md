@@ -1,19 +1,20 @@
 欢迎大家提交 PR，改善 HSD。
 
 可能的改善点：
-* 本地化字符串
+* 支持 websocket（用于显示 console log、网络请求）
 * view debug, show clipped content，增量而不是全量更新视图
 * 增加单元测试
 * view debug 使用基类接口访问 view 的属性
 * view debug 选中视图后自动 scroll navigation items
 * 视图调试，选中视图时，显示其父视图链
 * 学习 Xcode "view hierarchy debug"，丰富视图调试能力
-* view debug, preventevent 控制台有warning
+* view debug, preventevent 控制台有 warning
 * post请求支持多数据块(验证大的text/plain是否会切块)
 * 支持打印断点处的堆栈
 * 减少对第三方库的依赖（如 FMDB）
 
 完成
+* 本地化字符串
 * file explorer，支持上传文件后显示成功或失败 notification
 * file explorer，支持上传文件
 * file explorer，支持预览图片
