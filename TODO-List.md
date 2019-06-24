@@ -1,7 +1,7 @@
 欢迎大家提交 PR，改善 HSD。
 
 可能的改善点：
-* 支持 websocket（用于显示 console log、网络请求）
+* 显示网络请求
 * view debug, show clipped content，增量而不是全量更新视图
 * 增加单元测试
 * view debug 使用基类接口访问 view 的属性
@@ -14,6 +14,7 @@
 * 减少对第三方库的依赖（如 FMDB）
 
 完成
+* 支持 websocket（用于显示 console log、网络请求）
 * 本地化字符串
 * file explorer，支持上传文件后显示成功或失败 notification
 * file explorer，支持上传文件
